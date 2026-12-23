@@ -6,7 +6,7 @@ User interface in English, German, Spanish, French and Italian.
 *Formerly UpdateHarbor. Version 2.0 merges UpdateHarbor and CleanHarbor – your settings, servers and SSH key are taken over automatically.*
 
 - **Health score** – 0–100 with the three changes that help most (pending updates included)
-- **Updates** – programs via winget, Windows Update including drivers and firmware/BIOS (shown separately, pick what you want), Harbor apps, problem devices; hide entries you don't want to update
+- **Updates** – programs via winget, Windows Update including firmware/BIOS, a separate drivers card (new and installed drivers with version and date; pick what you want), Harbor apps, problem devices; hide entries you don't want to update
 - **Server (optional)** – over SSH: system packages (apt, security updates marked, `omv-upgrade` on OpenMediaVault), Docker containers, firmware via fwupd, reboot needed
 - **Quick clean** – temporary files, Recycle Bin, browser caches, thumbnails, crash reports – without administrator rights
 - **Junk files** – also Windows Update leftovers, Delivery Optimization, system logs, Windows.old, old components (DISM); optional restore point first
