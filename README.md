@@ -21,6 +21,7 @@ User interface in English, German, Spanish, French and Italian.
 - **Privacy** – ads, suggestions and telemetry switches
 - **Drivers & boot** – boot time history, what slows down boot, old unused driver packages
 - **History and reminder** – how much was freed per month; optional reminder after N days (only above 300 MB)
+- **Start animation** – a heart rises from the harbour and becomes the logo, with sound; both can be switched off in the settings
 - Nothing is ever installed or deleted automatically – you always see the list first and confirm.
 
 Part of the Harbor family: [TuneHarbor](https://github.com/Team-HGreat/tuneharbor) · [RiffHarbor](https://github.com/Team-HGreat/riffharbor) · [ShellHarbor](https://github.com/Team-HGreat/shellharbor) · [DataHarbor](https://github.com/Team-HGreat/dataharbor) · [DokuHarbor](https://github.com/Team-HGreat/dokuharbor) · [MediaHarbor](https://github.com/Team-HGreat/mediaharbor) · [SensorHarbor](https://github.com/Team-HGreat/sensorharbor)
